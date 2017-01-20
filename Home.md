@@ -15,8 +15,8 @@ Tämä on harjoitustyön etusivu
 ### Tiedot
 
 * Slack: mika / Github: Nakuz0r / Opiskelijatunnus: K2943
-* Versionumero X.Y.Z
-* [Linkki vaatimusmäärittelyyn]()
+* Versionumero 0.1
+* [Linkki vaatimusmäärittelyyn](Vaatimusmaarittely)
 
 
 
