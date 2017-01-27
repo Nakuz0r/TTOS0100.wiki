@@ -1,13 +1,10 @@
-## Persoona esimerkit:
+## Asiakasprofiilit:
 
-Osan profiilihahmoista määritteli [Juha Hautanen](https://www.linkedin.com/in/juhahautanen)
-Kiitoksia! 
-
-Näitä hahmo esimerkkejä voidaan käyttää palvelumäärittelyssä/suunnittelun tukena.
+TTOS0100-Kurssin mahdolliset asiakasprofiilit.
 
 
 
-# Persoona 1
+# Asiakasprofiili 1
 
 ![](https://openclipart.org/image/300px/svg_to_png/219445/Young.png&disposition=attachment)
 
@@ -17,8 +14,6 @@ Näitä hahmo esimerkkejä voidaan käyttää palvelumäärittelyssä/suunnittel
 projektimyyjänä KS-Wastemanagement jätepalvelussa. Jarno harrastaa monipuolisesti liikuntaa.
 Hän asuu Muuramessa rivitalossa yksin kolmen kissan kanssa. Työn takia hän on paljon reissussa eri paikkakunnilla.
 Jarmolla on kolme Seroki-kissaa (Vamppi, Skepa ja Jarna)
-
-  * Arvo: Uskalikot, vaikuttajat
 
 
 ### Ryhmä/segmentti:
@@ -31,7 +26,7 @@ Töissä käytössä monipuoliset tietotekniset välineet. Kotona paljon viihde-
 
 
 
-# Persoona 2
+# Asiakasprofiili 2
 
 ![](https://openclipart.org/image/300px/svg_to_png/315/TheresaKnott-worldlabel-ladyface.png&disposition=attachment)
 
@@ -40,8 +35,6 @@ Töissä käytössä monipuoliset tietotekniset välineet. Kotona paljon viihde-
   * Olga Tammimäki
   * Olga on 36-vuotias toimintaterapia opiskelija. Hän on alanvaihtaja, sillä hän on aikaisemmalta ammatiltaan artesaani, 
 mutta alan töitä on ollut todella vaikea saada. Toisaalta vuodet ovat vierähtäneet lasten kanssa kotona, mutta nyt kun nuorinkin on koulussa, on aika miettiä omaa ammatillista tulevaisuutta. Olga asuu Petäjävedellä omakotitalossa. Hän harrastaa omavarasitaloutta ja pitää eettisyyttä merkittävänä tekijänä. Tammimäen suvulla on maatila, joka on ollut tyhjillään viimeiset 10 vuotta. Tilalle olisi hyvä löytää uutta käyttöä.
-
-  * Arvo: Avoin etsijä
 
 ### Ryhmä/segmentti:
 
@@ -56,7 +49,7 @@ Googlen käyttö ja dokumenttien kirjoittelu sujuu. Puhelin aplikaatioita tarpee
 
 
 
-# Persoona 3
+# Asiakasprofiili 3
 
 ![](https://openclipart.org/image/300px/svg_to_png/201539/diamonds-and-money.png&disposition=attachment)
 
@@ -69,7 +62,6 @@ Hän on 55 vuotias valtiotieteen maisteri. Hän toimii erityisasiantuntijan tms.
 
 Simolla on rotukoira Aasian hirvikoira Kalle, ja kääpiösnautseri Köntsä 
 
-### Arvot  
 
 Konservatiivinen, mutta kiinnostunut teknologiasta
 
@@ -81,7 +73,7 @@ Viranomainen
 
 Käytössä yleensä kannettava tietokone (PC)
 
-# Persoona 4
+# Asiakasprofiili 4
 
 ![](https://openclipart.org/image/300px/svg_to_png/62575/1274679653.png&disposition=attachment)
 
@@ -104,7 +96,7 @@ Mahdollinen PetCapsule-asiakas
 
 Vehkeet kunnossa!
 
-# Persoona 5
+# Asiakasprofiili 5
 
 ![](https://openclipart.org/image/300px/svg_to_png/181752/womanmoney.png&disposition=attachment)
 
@@ -125,7 +117,7 @@ Pet Capsule-hoitokotiyrittäjä ?
 
 ### Välineet ja vehkeet:
 
-# Persoona 6
+# Asiakasprofiili 6
 
 ![](https://openclipart.org/image/300px/svg_to_png/161701/oldmanandabook.png&disposition=attachment)
 
