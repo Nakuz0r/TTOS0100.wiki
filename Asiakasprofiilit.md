@@ -68,7 +68,7 @@ Käytössä yleensä kannettava tietokone sekä älypuhelin.
   * Sergei Stroganoff
   * Sergei on 24-vuotias venäläinen opiskelija
   * Sergei ei puhu kovin hyvää Suomea, enemmän Englantia ja Venäjää. Sergein harrastuksiin kuuluu ohjelmointi
-sekä lenkkeily.
+sekä lenkkeily. Sergein tehtävänä tehdä vertaisarviointi kaverin työstä
 
 ### Ryhmä/segmentti:
 
