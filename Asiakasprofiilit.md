@@ -1,6 +1,6 @@
 ## Asiakasprofiilit:
 
-TTOS0100-Kurssin mahdolliset asiakasprofiilit.
+TTOS0100-Kurssin asiakasprofiilit.
 
 
 
