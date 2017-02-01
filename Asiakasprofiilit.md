@@ -21,7 +21,7 @@ Olavilla on käytössään kaikenmaailman teknologiaa eikä rajoittavia tekijöi
 
 # Asiakasprofiili 2
 
-![](https://openclipart.org/image/300px/svg_to_png/315/TheresaKnott-worldlabel-ladyface.png&disposition=attachment)
+![](https://cdn.pixabay.com/photo/2014/04/03/10/53/girl-311628_960_720.png)
 
 ## Persoona
 
