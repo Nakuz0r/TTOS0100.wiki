@@ -6,7 +6,7 @@ TTOS0100-Kurssin asiakasprofiilit.
 
 # Asiakasprofiili 1
 
-![](https://openclipart.org/image/300px/svg_to_png/219445/Young.png&disposition=attachment)
+![](https://cdn.pixabay.com/photo/2012/04/13/01/12/man-31607_960_720.png)
 
   * Oikarinen Olavi
   * Olavi on 25-vuotias viimeisen vuoden opiskelija. 
