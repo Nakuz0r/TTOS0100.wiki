@@ -38,6 +38,7 @@
 
 
 ![](https://i.imgur.com/t0QSLOH.png&disposition=attachment)
+![](https://i.imgur.com/0mbQGCt.png&disposition=attachment)
 
 ## Asiakaspolku (Customer Journey)
 
