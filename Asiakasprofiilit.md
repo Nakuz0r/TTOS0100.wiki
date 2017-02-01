@@ -80,7 +80,7 @@ Tietokoneen käyttö sekä mobiililaitteet hallussa.
 
 # Asiakasprofiili 5
 
-![](https://cdn.pixabay.com/photo/2016/04/01/09/43/cartoon-1299532_960_720.png&disposition=attachment)
+![](https://cdn.pixabay.com/photo/2016/04/01/09/43/cartoon-1299532_960_720.png)
 
 ### Persoona
 
