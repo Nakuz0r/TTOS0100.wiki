@@ -80,7 +80,7 @@ Tietokoneen käyttö sekä mobiililaitteet hallussa.
 
 # Asiakasprofiili 5
 
-![](https://openclipart.org/image/300px/svg_to_png/181752/womanmoney.png&disposition=attachment)
+![](https://img.clipartfest.com/2843bfb2f1d3f0438678529c9f6fbad1_clipart-cartoon-people-free-clipart-cartoon-people_744-1052.svg&disposition=attachment)
 
 ### Persoona
 
