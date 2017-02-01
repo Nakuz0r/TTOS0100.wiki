@@ -38,12 +38,12 @@
 
 
 ![](https://i.imgur.com/t0QSLOH.png&disposition=attachment)
-![](https://i.imgur.com/0mbQGCt.png&disposition=attachment)
+
 
 ## Asiakaspolku (Customer Journey)
 
 ![](https://i.imgur.com/BnmRp7O.png&disposition=attachment)
-
+![](https://i.imgur.com/0mbQGCt.png&disposition=attachment)
 
 ## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
 
