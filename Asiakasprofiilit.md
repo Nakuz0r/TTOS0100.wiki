@@ -68,6 +68,7 @@ Käytössä yleensä kannettava tietokone sekä älypuhelin.
   * Sergei on 24-vuotias venäläinen opiskelija
   * Sergei ei puhu kovin hyvää Suomea, enemmän Englantia ja Venäjää. Sergein harrastuksiin kuuluu ohjelmointi
 sekä lenkkeily.
+
 ### Ryhmä/segmentti:
 
 Asiakas/käyttäjä
