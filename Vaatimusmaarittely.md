@@ -44,6 +44,7 @@
 
 ![](https://i.imgur.com/BnmRp7O.png&disposition=attachment)
 ![](https://i.imgur.com/0mbQGCt.png&disposition=attachment)
+![](https://i.imgur.com/lww7qfR.png&disposition=attachment)
 
 ## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
 
