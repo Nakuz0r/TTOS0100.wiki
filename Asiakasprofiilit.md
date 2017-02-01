@@ -8,19 +8,16 @@ TTOS0100-Kurssin mahdolliset asiakasprofiilit.
 
 ![](https://openclipart.org/image/300px/svg_to_png/219445/Young.png&disposition=attachment)
 
-  * Opiskelija Olavi
+  * Oikarinen Olavi
   * Olavi on 25-vuotias viimeisen vuoden opiskelija. 
-  * Olavi opiskelee viimeistä vuotta JAMK:issa.
+  * Olavin tavoitteena on päästä pois koulusta mahdollisimman pian, sillä kaikki kurssit ovat suoritettu
+ja oppari on enää arvioimatta. 
 
 ### Ryhmä/segmentti:
-
-Mahdollinen asiakas
-
+Asiakas
 ### Välineet ja vehkeet:
 
-Töissä käytössä monipuoliset tietotekniset välineet. Kotona paljon viihde-elektroniikkaa joissa käytetään suoratoistopalveluita. Harrastusmielessä on tehnyt myös joitain kotiautomaatiosovelluksia
-
-
+Olavilla on käytössään kaikenmaailman teknologiaa eikä rajoittavia tekijöitä.
 
 # Asiakasprofiili 2
 
@@ -28,14 +25,18 @@ Töissä käytössä monipuoliset tietotekniset välineet. Kotona paljon viihde-
 
 ## Persoona
 
-  * Olga Opettaja
-  * Olga on 42-vuotias Opettaja JAMK:issa.
+  * Virpi Veikkola
+  * Virpi on 45-vuotias opettaja.
+  * Virpi on tavallinen opettaja joka ei tajua tietotekniikasta kovinkaan paljoa, pienten sovellusten
+käyttö onnistuu, virpillä on myös huono näkö eivätkä lasit satu aina mukaan.
 
 ### Ryhmä/segmentti:
 
+Opettaja
+
 ### Välineet ja vehkeet:
 
-Googlen käyttö ja dokumenttien kirjoittelu sujuu. Puhelin aplikaatioita tarpeen mukaan. 
+Pienimuotoinen tietokoneen käyttö onnistuu ongelmitta, google docsit jne. Mobiili applikaatiot myös hieman.
 
 
 
@@ -46,15 +47,16 @@ Googlen käyttö ja dokumenttien kirjoittelu sujuu. Puhelin aplikaatioita tarpee
 
 ### Persoona
 
-Ville Vertaisarvioija
-
-Ville on 24-vuotias opiskelija.
+  * Kalle Kolkkanen 
+  * Kalle on 55-vuotias Kyberturvallisuuden asiantuntija, ja maan johtavan kyberturvallisuus firman johtaja. 
 
 ### Ryhmä/segmentti:
 
+Työnantaja, joku ryhmä sil oli
+
 ### Välineet ja vehkeet:
 
-Käytössä yleensä kannettava tietokone (PC)
+Käytössä yleensä kannettava tietokone sekä älypuhelin.
 
 # Asiakasprofiili 4
 
@@ -62,15 +64,18 @@ Käytössä yleensä kannettava tietokone (PC)
 
 ### Persoona
 
-Matti Meikäläinen?
-
+  * Sergei Stroganoff
+  * Sergei on 24-vuotias venäläinen opiskelija
+  * Sergei ei puhu kovin hyvää Suomea, enemmän Englantia ja Venäjää. Sergein harrastuksiin kuuluu ohjelmointi
+sekä lenkkeily.
 ### Ryhmä/segmentti:
 
-Mahdollinen PetCapsule-asiakas
+Asiakas/käyttäjä
 
 ### Välineet ja vehkeet:
 
-Vehkeet kunnossa!
+Tietokoneen käyttö sekä mobiililaitteet hallussa.
+
 
 # Asiakasprofiili 5
 
@@ -78,18 +83,13 @@ Vehkeet kunnossa!
 
 ### Persoona
 
-Maija Laatikka
-Maija on 34-vuotias 
-tilapalveluasiantuntija 
-Latopolis Oy tilapalvelu-
-yhtiössä. Maija asuu Jyväskylässä harrastaa rivitanssia ja viinin tekoa, joista julkaisee blogia. 
-Vapaa-ajallaan hän myös lenkittää naapurien koira, koska omistajat ovat vanhoja ihmisiä-
+  * Maija Meikäläinen
+  * 
 
-Arvo: Sijoittuu arvokeskiöön
 
 ### Ryhmä/segmentti:
 
-Pet Capsule-hoitokotiyrittäjä ?
+
 
 ### Välineet ja vehkeet:
 
