@@ -60,7 +60,7 @@ Käytössä yleensä kannettava tietokone sekä älypuhelin.
 
 # Asiakasprofiili 4
 
-![](https://openclipart.org/image/300px/svg_to_png/62575/1274679653.png&disposition=attachment)
+![](https://cdn.pixabay.com/photo/2016/05/30/15/29/bear-1424980_960_720.png&disposition=attachment)
 
 ### Persoona
 
