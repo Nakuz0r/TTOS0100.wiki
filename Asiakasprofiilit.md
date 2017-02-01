@@ -43,7 +43,7 @@ Pienimuotoinen tietokoneen käyttö onnistuu ongelmitta, google docsit jne. Mobi
 
 # Asiakasprofiili 3
 
-![](https://openclipart.org/image/300px/svg_to_png/201539/diamonds-and-money.png&disposition=attachment)
+![](https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRc64sZumQ0VG1g4nvuCzBnn8_pL3VMgulP0wrRfKxthEc1Qx_ulg&disposition=attachment)
 
 ### Persoona
 
