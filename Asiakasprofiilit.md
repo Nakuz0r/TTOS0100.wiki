@@ -48,11 +48,12 @@ Pienimuotoinen tietokoneen käyttö onnistuu ongelmitta, google docsit jne. Mobi
 ### Persoona
 
   * Kalle Kolkkanen 
-  * Kalle on 55-vuotias Kyberturvallisuuden asiantuntija, ja maan johtavan kyberturvallisuus firman johtaja. 
+  * Kalle on 55-vuotias Kyberturvallisuuden asiantuntija, ja maan johtavan kyberturvallisuus firman johtaja.
+Kalle tilaa korkeakouluilta opinnäytetöitä yritykselleen.
 
 ### Ryhmä/segmentti:
 
-Työnantaja, joku ryhmä sil oli
+Tilaaja/työnantaja
 
 ### Välineet ja vehkeet:
 
