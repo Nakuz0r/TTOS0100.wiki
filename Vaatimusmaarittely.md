@@ -31,7 +31,6 @@
 
 ## Asiakastarina
 
-
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
 ## Sidosryhmäkuva (Stakeholder map)
