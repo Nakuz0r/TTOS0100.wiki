@@ -108,10 +108,6 @@ Opiskelija valmistelee työnsä, ja lisää sen Opparin Arviointityökaluun tila
 |:-:|:-:|:-:|:-:|
 | TTX001 | Suojattu HTTPS yhteys | Tietoturva |
 | TTX002 | Tunnistautuminen/kirjautuminen JAMK tunnuksilla | Tietoturva |
-| TTX003 | Vaatimus? | Tietoturva |
-| TTX004 | Vaatimus? | Tietoturva |
-| TTX005 | Vaatimus? | Tietoturva |
-| TTX006 | Vaatimus? | Tietoturva |
 
 ## Palvelu MockUp-prototyyppi
 
@@ -128,12 +124,6 @@ Opiskelija valmistelee työnsä, ja lisää sen Opparin Arviointityökaluun tila
 | [Ominaisuus 1](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
 | [Ominaisuus 2](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
 | [Ominaisuus 3](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| [Ominaisuus 4](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| [Ominaisuus 5](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| [Ominaisuus 6](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| [Ominaisuus 7](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-
-
 
 ## Julkaisun suunnitelma
 
