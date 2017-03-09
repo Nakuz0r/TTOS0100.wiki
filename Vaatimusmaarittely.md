@@ -18,9 +18,12 @@
 * [Lähteet]()
 
 ## Johdatus
+
   * Karo Saharinen on pyytänyt meitä tekemään hänelle opparin arviointi työkalun, joka nopeuttaa huomattavasti heidän arviointi mahdollisuuksia kaiken muun kiireen keskellä.
+
 ### Palvelukuvaus
   * Asiakas haluaa automatisoida opinnäytetöiden arvioinnin, tällä hetkellä se on todella alkeellisella tasolla ja he arvioivat töitä PDF tiedoston avulla, joka on todella laaja ja rankkaa seurata kokoajan. 
+
 ### Vaatimusmäärittelytyön tilaaja
   * Karo Saharinen
 
