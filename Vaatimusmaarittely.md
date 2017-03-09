@@ -38,7 +38,7 @@ Opiskelija alkaa tuskailla opinnäytetyönsä arvoinnista, koska opiskelut ovat 
 Opiskelija valmistelee työnsä, ja lisää sen Opparin Arviointityökaluun tilaajan(kenelle tehdään, esim. työnantaja), koulutusvastaavan, vertaisarvioijan ja ohjaajien nähtäväksi. Opparin Arviointityökalussa opiskelijan täytyy lisätä työnsä palvelimelle tuetussa muodossa (PDF, RTF, DOCX), jotta se on yhteensopiva monen laitteen kanssa.
 
 ## Profiilikuvaukset
-[Profiilikuvaukset linkki]()
+[Profiilikuvaukset linkki](https://github.com/Nakuz0r/TTOS0100/wiki/Asiakasprofiilit)
 
 ## Sidosryhmäkuva (Stakeholder map)
 
