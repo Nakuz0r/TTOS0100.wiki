@@ -52,7 +52,8 @@ Opiskelija valmistelee työnsä, ja lisää sen Opparin Arviointityökaluun tila
 
 ## Yleiset käyttötapaukset (General Use Cases)
 
-![](https://openclipart.org/image/800px/svg_to_png/28058/cfry-Use-Case.png&disposition=attachment)
+![Use Case 1](https://github.com/Nakuz0r/TTOS0100/wiki/Use-Case-1)
+![Use Case 2](https://github.com/Nakuz0r/TTOS0100/wiki/Use-Case-2)
 
 
 ## Palveluun liittyvät toiminnalliset vaatimukset
