@@ -104,8 +104,8 @@ Opiskelija valmistelee työnsä, ja lisää sen Opparin Arviointityökaluun tila
 
 | Id | Vaatimuksen kuvaus | kategoria |
 |:-:|:-:|:-:|:-:|
-| TTX001 | Vaatimus? | Tietoturva |
-| TTX002 | Vaatimus? | Tietoturva |
+| TTX001 | Suojattu HTTPS yhteys | Tietoturva |
+| TTX002 | Tunnistautuminen/kirjautuminen JAMK tunnuksilla | Tietoturva |
 | TTX003 | Vaatimus? | Tietoturva |
 | TTX004 | Vaatimus? | Tietoturva |
 | TTX005 | Vaatimus? | Tietoturva |
