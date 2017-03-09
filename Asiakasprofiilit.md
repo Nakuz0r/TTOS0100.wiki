@@ -98,7 +98,7 @@ ja kaikki ilkeyden teko pientä korvausta vastaan tai vaan ihan huvikseen.
 
 # Asiakasprofiili 6
 
-![](KUVATÄHÄN:D)
+![](http://www.clipartbest.com/cliparts/dcr/8Lp/dcr8Lpdc9.png)
 
   * Karoliina Koulutusvastaava
   * Karoliina on 42-vuotias koulutusvastaava. 
