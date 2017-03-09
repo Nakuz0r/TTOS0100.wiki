@@ -53,6 +53,7 @@ Opiskelija valmistelee työnsä, ja lisää sen Opparin Arviointityökaluun tila
 ## Yleiset käyttötapaukset (General Use Cases)
 
 [Use Case 1](https://github.com/Nakuz0r/TTOS0100/wiki/Use-Case-1)
+
 [Use Case 2](https://github.com/Nakuz0r/TTOS0100/wiki/Use-Case-2)
 
 
