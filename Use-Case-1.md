@@ -2,5 +2,8 @@
 ## Use Case 1, Opinnäytetyön arviointi.
 
 ##Vaiheet
-  *LOL
-  *:D
+1.
+2.
+3.
+4.
+5.
