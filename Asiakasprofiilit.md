@@ -105,7 +105,7 @@ ja kaikki ilkeyden teko pientä korvausta vastaan tai vaan ihan huvikseen.
   * Karoliinan tehtävänä on saada potkittua opiskelijat pois koulusta, joten opparin arviointi työkalu on hänelle hyvin lähellä sydäntä. 
 
 ### Ryhmä/segmentti:
-Koulutusvastaava
+  * Koulutusvastaava
 ### Välineet ja vehkeet:
 
-Mac, iPad.
+  * Mac, iPad.
