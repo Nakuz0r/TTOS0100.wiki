@@ -81,7 +81,6 @@ Opiskelija valmistelee työnsä, ja lisää sen Opparin Arviointityökaluun tila
 
 | Id | Vaatimuksen kuvaus | kategoria |
 |:-:|:-:|:-:|:-:|
-
 | ETX001 | Täytyy toimia kaikilla selaimilla | Ei-toiminnallinen 
 | ETX002 | Täytyy toimia mobiililaitteilla | Ei-toiminnallinen 
 | ETX003 | Tukee montaa eri kieltä (Suomi, Ruotsi, Englanti) | Ei-toiminnallinen 
