@@ -18,20 +18,20 @@
 * [Lähteet]()
 
 ## Johdatus
-
-
-
+  * Karo Saharinen on pyytänyt meitä tekemään hänelle opparin arviointi työkalun, joka nopeuttaa huomattavasti heidän arviointi mahdollisuuksia kaiken muun kiireen keskellä.
 ### Palvelukuvaus
-
+  * Asiakas haluaa automatisoida opinnäytetöiden arvioinnin, tällä hetkellä se on todella alkeellisella tasolla ja he arvioivat töitä PDF tiedoston avulla, joka on todella laaja ja rankkaa seurata kokoajan. 
 ### Vaatimusmäärittelytyön tilaaja
-
+  * Karo Saharinen
 
 ### Vaatimusmäärittelyn toimittaja
-
+  * 1 Vuoden opiskelijat Ohjelmisto-suunnittelu ja -testaus kurssilta.
 
 ## Asiakastarina
+  * Opiskelijan asiakastarina
+Opiskelija alkaa tuskailla opinnäytetyönsä arvoinnista, koska opiskelut ovat loppusuoralla ja opinnäyte työ on viimeistelyjä vaille valmiina. Opiskelija ottaa yhteyttä koulutusvastaavaan ja ohjaajaansa, he neuvovat häntä laittamaan opinnäytetyönsä valmiiksi Opparin Arviointityökaluun lähetettäväksi.
 
-## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
+Opiskelija valmistelee työnsä, ja lisää sen Opparin Arviointityökaluun tilaajan(kenelle tehdään, esim. työnantaja), koulutusvastaavan, vertaisarvioijan ja ohjaajien nähtäväksi. Opparin Arviointityökalussa opiskelijan täytyy lisätä työnsä palvelimelle tuetussa muodossa (PDF, RTF, DOCX), jotta se on yhteensopiva monen laitteen kanssa.
 
 ## Sidosryhmäkuva (Stakeholder map)
 
@@ -45,17 +45,6 @@
 ![](https://i.imgur.com/0mbQGCt.png&disposition=attachment)
 ![](https://i.imgur.com/lww7qfR.png&disposition=attachment)
 
-## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
-
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| GENREQ001 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ002 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ003 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ004 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ005 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-
-
 
 ## Yleiset käyttötapaukset (General Use Cases)
 
@@ -67,56 +56,54 @@
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ001 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ002 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ003 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ004 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ005 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
+| TVX001 | Mahdollisuus vaihtaa kieltä, suomi ruotsi tai englanti. | Käytettävyys
+| TVX002 | Mahdollista kirjautua sisään ja ulos | Tunnistautuminen
+| TVX003 | Mahdollisuus lukea opinnäytetöitä | Käytettävyys
+| TVX004 | Opiskelija saa ilmoituksen kun hänen opinnäytetyö on arvioitu | Ilmoitukset
+| TVX005 | Koulutusvastaavan täytyy pystyä lukemaan työ, vaikka ei arvioisi tätä | Käytettävyys
+| TVX006 | Arvioijien sekä arvioitavan täytyy pystyä tunnistautumaan | Tunnistautuminen 
+| TVX007 | Arvoijat saavat ilmoituksen, kun heille on lisätty työ jonka he voivat arvioida | Ilmoitukset 
+| TVX008 | Kaikkien käyttäjien täytyy pystyä tulostamaan itseään koskeva työ | Käytettävyys 
+| TVX009 | Pystyy keskeyttämään arvioinnin ja jatkamaan myöhemmin | Käytettävyys   
+| TVX010 | Pystyy navigoimaan ohjelman sisällä vaivattomasti | Käytettävyys   
 
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
 
+| ETX001 | Täytyy toimia kaikilla selaimilla | Ei-toiminnallinen 
+| ETX002 | Täytyy toimia mobiililaitteilla | Ei-toiminnallinen 
+| ETX003 | Tukee montaa eri kieltä (Suomi, Ruotsi, Englanti) | Ei-toiminnallinen 
+| ETX004 | Istunnon aika katkaisu, jos ei havaita aktiivisuutta 60min sisällä | Ei-toiminnallinen 
+| ETX005 | Valmiit arvioinnit täytyy olla heti näkyvissä | Ei-toiminnallinen 
 
 ### Suorituskyky? (Performance)
 
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
+| SKX001 | Sivun täytyy latautua alle 0,5s | Suorituskyky
+| SKX002 | Täytyy kestää minimissään 200 samanaikaisen käyttäjän kuormitus | Suorituskyky
 
 ### Luotettavuus?
 
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Luotettavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Luotettavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Luotettavuus | Kuka vastaa | 
+| LVX001 | Palvelun täytyy tallentaa tiedot virheen sattuessa, jotta kaikki tiedot eivät häviä | Luotettavuus
+| LVX002 | Ei vaadi kirjautumista pankkitunnuksilla | Luotettavuus | Kuka vastaa | 
+| LVX003 | Vaatimus? | Luotettavuus | Kuka vastaa | 
 
 
 ### Tietoturva?
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-
-### Käytettävyys
-
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-
+| TTX001 | Vaatimus? | Tietoturva | Kuka vastaa | 
+| TTX002 | Vaatimus? | Tietoturva | Kuka vastaa | 
+| TTX003 | Vaatimus? | Tietoturva | Kuka vastaa | 
+| TTX004 | Vaatimus? | Tietoturva | Kuka vastaa | 
+| TTX005 | Vaatimus? | Tietoturva | Kuka vastaa | 
+| TTX006 | Vaatimus? | Tietoturva | Kuka vastaa | 
 
 ## Palvelu MockUp-prototyyppi
 
