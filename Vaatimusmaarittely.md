@@ -55,10 +55,10 @@ Opiskelija valmistelee työnsä, ja lisää sen Opparin Arviointityökaluun tila
 ![](https://openclipart.org/image/800px/svg_to_png/28058/cfry-Use-Case.png&disposition=attachment)
 
 
-## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
+## Palveluun liittyvät toiminnalliset vaatimukset
 
 
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
+| Id | Vaatimuksen kuvaus | kategoria |
 |:-:|:-:|:-:|:-:|
 | TVX001 | Mahdollisuus vaihtaa kieltä, suomi ruotsi tai englanti. | Käytettävyys
 | TVX002 | Mahdollista kirjautua sisään ja ulos | Tunnistautuminen
@@ -72,7 +72,7 @@ Opiskelija valmistelee työnsä, ja lisää sen Opparin Arviointityökaluun tila
 | TVX010 | Pystyy navigoimaan ohjelman sisällä vaivattomasti | Käytettävyys   
 
 
-## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
+## Palveluun liittyvät ei-toiminnalliset vaatimukset
 
 | ETX001 | Täytyy toimia kaikilla selaimilla | Ei-toiminnallinen 
 | ETX002 | Täytyy toimia mobiililaitteilla | Ei-toiminnallinen 
@@ -80,34 +80,31 @@ Opiskelija valmistelee työnsä, ja lisää sen Opparin Arviointityökaluun tila
 | ETX004 | Istunnon aika katkaisu, jos ei havaita aktiivisuutta 60min sisällä | Ei-toiminnallinen 
 | ETX005 | Valmiit arvioinnit täytyy olla heti näkyvissä | Ei-toiminnallinen 
 
-### Suorituskyky? (Performance)
+### Suorituskyky
 
 
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
+| Id | Vaatimuksen kuvaus | kategoria |
 |:-:|:-:|:-:|:-:|
 | SKX001 | Sivun täytyy latautua alle 0,5s | Suorituskyky
 | SKX002 | Täytyy kestää minimissään 200 samanaikaisen käyttäjän kuormitus | Suorituskyky
 
-### Luotettavuus?
+### Luotettavuus
 
 
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
+| Id | Vaatimuksen kuvaus | kategoria |
 |:-:|:-:|:-:|:-:|
-| LVX001 | Palvelun täytyy tallentaa tiedot virheen sattuessa, jotta kaikki tiedot eivät häviä | Luotettavuus
-| LVX002 | Ei vaadi kirjautumista pankkitunnuksilla | Luotettavuus | Kuka vastaa | 
-| LVX003 | Vaatimus? | Luotettavuus | Kuka vastaa | 
+| LVX001 | Palvelun täytyy tallentaa tiedot virheen sattuessa, jotta kaikki tiedot eivät häviä | Luotettavuus |
 
+### Tietoturva
 
-### Tietoturva?
-
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
+| Id | Vaatimuksen kuvaus | kategoria |
 |:-:|:-:|:-:|:-:|
-| TTX001 | Vaatimus? | Tietoturva | Kuka vastaa | 
-| TTX002 | Vaatimus? | Tietoturva | Kuka vastaa | 
-| TTX003 | Vaatimus? | Tietoturva | Kuka vastaa | 
-| TTX004 | Vaatimus? | Tietoturva | Kuka vastaa | 
-| TTX005 | Vaatimus? | Tietoturva | Kuka vastaa | 
-| TTX006 | Vaatimus? | Tietoturva | Kuka vastaa | 
+| TTX001 | Vaatimus? | Tietoturva |
+| TTX002 | Vaatimus? | Tietoturva |
+| TTX003 | Vaatimus? | Tietoturva |
+| TTX004 | Vaatimus? | Tietoturva |
+| TTX005 | Vaatimus? | Tietoturva |
+| TTX006 | Vaatimus? | Tietoturva |
 
 ## Palvelu MockUp-prototyyppi
 
