@@ -95,3 +95,17 @@ ja kaikki ilkeyden teko pientä korvausta vastaan tai vaan ihan huvikseen.
 
 ### Välineet ja vehkeet:
   * Maijalla on käytössä kaikki mitä löytyy, be prepared.
+
+# Asiakasprofiili 6
+
+![](KUVATÄHÄN:D)
+
+  * Karoliina Koulutusvastaava
+  * Karoliina on 42-vuotias koulutusvastaava. 
+  * Karoliinan tehtävänä on saada potkittua opiskelijat pois koulusta, joten opparin arviointi työkalu on hänelle hyvin lähellä sydäntä. 
+
+### Ryhmä/segmentti:
+Koulutusvastaava
+### Välineet ja vehkeet:
+
+Mac, iPad.
