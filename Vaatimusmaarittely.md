@@ -28,7 +28,8 @@
   * 1 Vuoden opiskelijat Ohjelmisto-suunnittelu ja -testaus kurssilta.
 
 ## Asiakastarina
-  Opiskelijan asiakastarina
+Opiskelijan asiakastarina
+
 Opiskelija alkaa tuskailla opinnäytetyönsä arvoinnista, koska opiskelut ovat loppusuoralla ja opinnäyte työ on viimeistelyjä vaille valmiina. Opiskelija ottaa yhteyttä koulutusvastaavaan ja ohjaajaansa, he neuvovat häntä laittamaan opinnäytetyönsä valmiiksi Opparin Arviointityökaluun lähetettäväksi.
 
 Opiskelija valmistelee työnsä, ja lisää sen Opparin Arviointityökaluun tilaajan(kenelle tehdään, esim. työnantaja), koulutusvastaavan, vertaisarvioijan ja ohjaajien nähtäväksi. Opparin Arviointityökalussa opiskelijan täytyy lisätä työnsä palvelimelle tuetussa muodossa (PDF, RTF, DOCX), jotta se on yhteensopiva monen laitteen kanssa.
