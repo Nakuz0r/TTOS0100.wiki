@@ -55,7 +55,7 @@ Opiskelija valmistelee työnsä, ja lisää sen Opparin Arviointityökaluun tila
 
 ## Yleiset käyttötapaukset (General Use Cases)
 
-[Use Case 1](https://github.com/Nakuz0r/TTOS0100/wiki/Use-Case-1---Opinn%C3%A4ytety%C3%B6n-arviointi)
+[Use Case 1 Opinnäytetyön arviointi](https://github.com/Nakuz0r/TTOS0100/wiki/Use-Case-1---Opinn%C3%A4ytety%C3%B6n-arviointi)
 
 [Use Case 2](https://github.com/Nakuz0r/TTOS0100/wiki/Use-Case-2---Opinn%C3%A4ytety%C3%B6n-l%C3%A4hett%C3%A4minen)
 
