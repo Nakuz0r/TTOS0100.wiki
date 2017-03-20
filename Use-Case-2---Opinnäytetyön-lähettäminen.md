@@ -15,7 +15,9 @@ Opinnäytetyö olisi valmis arviointia vaille, opiskelijan täytyy vain lähett�
 
 6.Opiskelija klikkaa "Lisää" painiketta, jolloin kaikille henkilöille jotka hän valitsi listasta lähtee ilmoitus, että heille on yksi uusi työ arvioitavana Opparin Arviointityökalussa.
 
-7.Opiskelija kirjautuu ulos palvelusta ja odottaa arviointia.
+7.Ilmoitukset lähetetään eteenpäin.
+
+8.Opiskelija kirjautuu ulos palvelusta ja odottaa arviointia.
 
 ## Poikkeukset
 2.1 Tunnukset eivät kelpaa. Pyydä uudet tunnukset painamalla "Unohditko salasanasi" painiketta.
