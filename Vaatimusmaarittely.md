@@ -12,10 +12,7 @@
 * [Yleiset ei-toiminnalliset vaatimukset](#palveluun-liittyv%C3%A4t-ei-toiminnalliset-vaatimukset)
 * [Palvelu MockUp](#palvelu-mockup-prototyyppi)
 * [Tärkeimmät ominaisuudet](#t%C3%A4rkeimm%C3%A4t-tunnistetut-ominaisuudet-features)
-* [Julkaisun suunnitelma](#julkaisun-suunnitelma)
-* [Palvelun/ohjelmiston arkkitehtuuri](#palvelunohjelmiston-arkkitehtuuri)
 * [Testaus ja laadunvarmistus](#testauksen-vaatimukset-testing-requirements)
-* [Lähteet](#dokumentit-standardit-ja-l%C3%A4hteet)
 
 ## Johdatus
 
