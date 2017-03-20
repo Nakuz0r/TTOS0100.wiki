@@ -20,7 +20,7 @@
 
   * Vaatimus: [TVX004](https://github.com/Nakuz0r/TTOS0100/wiki/Vaatimusmaarittely#palveluun-liittyv%C3%A4t-toiminnalliset-vaatimukset) Kaikki osapuolet saavat ilmoituksen, kun niille on tarvetta.   
   * Käyttötapaus: [Use Case 2](https://github.com/Nakuz0r/TTOS0100/wiki/Use-Case-2---Opinn%C3%A4ytety%C3%B6n-l%C3%A4hett%C3%A4minen)
-  * Ominaisuus: [XXXXX](https://github.com/Nakuz0r/TTOS0100/wiki/Ominaisuus-3:-Ilmoitusten-l%C3%A4hett%C3%A4minen)
+  * Ominaisuus: [Ominaisuus 3: Ilmoitusten lähettäminen](https://github.com/Nakuz0r/TTOS0100/wiki/Ominaisuus-3:-Ilmoitusten-l%C3%A4hett%C3%A4minen)
 
 ### Alkutilanne (Pre-state): 
 
