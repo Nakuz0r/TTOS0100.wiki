@@ -24,28 +24,17 @@
 
 ### Alkutilanne (Pre-state): 
 
-esim 1: Palvelu saavutettavissa, Kuormitusgeneraattori asennettu, kirjautumistunnus luotu, ajanmittaus mahdollista
-
-esim 2: Palvelu saavutettavissa, puhelinumero asetettu kosteushälytykseen
+* Työ on valmis lisättäväksi palveluun.
 
 ### Testiaskeleet (Test Steps)
 
-esim 1:
-Toista seuraavat testiaskeleet palvelun kuormitusasteilla 30%, 50% ja 80%
+Toista seuraavat testiaskeleet.
 
 | Testiaskel | Odotettu tulos |
 | ---------- | -------------- |
-| 1. Aseta palvelun kuormitus | Kuormitus muuttuu asetetuksi |
-| 2. Mittaa kirjaantumiseen kuluva aika | |
-| 3. Kirjaudu ulos palvelusta | Palvelusta uloskirjautuminen onnistuu |
-
-esim 2:
-
-| Testiaskel | Odotettu tulos |
-| ---------- | -------------- |
-| 1. Aseta kosteuden hälytysraja 50%:iin | Hälytysraja muuttuu näytöllä |
-| 2. Nosta kosteus yli 50%:in | Järjestelmä lähettää hälytyksen käyttäjälle |
-| 3. Laske kosteus alle 50%:in | Järjesteläm lähettää hälytyksen peruutuksen |
+| 1. Lisää työ | Ilmoitukset lähetetään ja ne tulevat perille arvioijille |
+| 2. Mittaa aika, kuinka kauan siinä kestää. | |
+| 3. Arvioi työ | Ilmoitukset lähetetään kun työ on arvioitu |
 
 
 ### Huomioitava testin aikana
