@@ -20,7 +20,7 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Ominaisuuteen liittyvät käyttöliittymänäkymät tai mockup
 
-![](blob:http://imgur.com/715a738e-5f14-44a7-84cc-43c813fd3f89)
+![](http://i.imgur.com/C6dgKLB.png)
 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
