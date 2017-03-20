@@ -11,7 +11,7 @@ Ominaisuuden tarkoituksena on lähettää arvioijille ilmoitus, kun heille on li
 
 Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä tai pohjana niille.
 
-* [Use Case 1]()
+* [Use Case](https://github.com/Nakuz0r/TTOS0100/wiki/Use-Case-1---Opinn%C3%A4ytety%C3%B6n-arviointi)
 
 ### Mahdolliset käyttäjätarinat (User Storys)
 
