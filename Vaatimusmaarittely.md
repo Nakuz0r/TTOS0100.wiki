@@ -119,11 +119,11 @@ Opiskelija valmistelee työnsä, ja lisää sen Opparin Arviointityökaluun tila
 ## Tärkeimmät tunnistetut ominaisuudet (Features)
 
 
-| Ominaisuus | Prioriteetti | Muuta |
-| :-: | :-: | :-: |
-| [Ominaisuus 1](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| [Ominaisuus 2](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| [Ominaisuus 3](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
+| Ominaisuus | Prioriteetti |
+| :-: | :-: |
+| [Unohditko Salasanasi](https://github.com/Nakuz0r/TTOS0100/wiki/Ominaisuus-1:-Unohditko-salasanasi) | Korkea | 
+| [Ketkä Näkevät](https://github.com/Nakuz0r/TTOS0100/wiki/Ominaisuus-2:-Ketk%C3%A4-n%C3%A4kev%C3%A4t-valintaikkuna) | Matala | 
+| [Ilmoitusten lähettäminen](https://github.com/Nakuz0r/TTOS0100/wiki/Ominaisuus-3:-Ilmoitusten-l%C3%A4hett%C3%A4minen) | Korkea | 
 
 ## Julkaisun suunnitelma
 
