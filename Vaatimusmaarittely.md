@@ -126,7 +126,7 @@ Opiskelija valmistelee työnsä, ja lisää sen Opparin Arviointityökaluun tila
 
 ### Testattavuus
 
-| Id | Vaatimuksen kuvaus | kategoria |
+| Id | Vaatimuksen kuvaus | Kategoria |
 |:-:|:-:|:-:|
 | TES001 | Vaatimus? | Testattavuus |
 | TES002 | Vaatimus? | Testattavuus |
