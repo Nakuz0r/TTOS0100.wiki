@@ -2,7 +2,7 @@
 
 ## Use Case 2, Opinnäytetyön lähettäminen.
 Opinnäytetyö olisi valmis arviointia vaille, opiskelijan täytyy vain lähettää työnsä ohjelmaan muiden arvioitavaksi ja luettavaksi.
-##Vaiheet
+## Vaiheet
 1.Opiskelija avaa ohjelman selaimellaan.
 
 2.Kirjaudutaan sisään palveluun ja tunnistaudutaan.
@@ -17,7 +17,7 @@ Opinnäytetyö olisi valmis arviointia vaille, opiskelijan täytyy vain lähett�
 
 7.Opiskelija kirjautuu ulos palvelusta ja odottaa arviointia.
 
-##Poikkeukset
+## Poikkeukset
 2.1 Tunnukset eivät kelpaa. Pyydä uudet tunnukset painamalla "Unohditko salasanasi" painiketta.
 
 3.1 Tiedostomuoto on väärä. Sinun täytyy lisätä työ, joka on PDF, RTF tai DOCX muodossa.
