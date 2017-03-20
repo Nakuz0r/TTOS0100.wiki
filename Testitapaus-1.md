@@ -1,33 +1,26 @@
 ### Testitapaus ID  : TCID1234
 
-  * Testitapauksen suunnittelija: NarsuMan
-  * Testitapauksen hyväksyjä: Tarhytti
-  * Luontipvm : 26.06.2015
+  * Testitapauksen suunnittelija: Mika
+  * Testitapauksen hyväksyjä: Mika
+  * Luontipvm : 20.3.2017
 
 ### Päivityshistoria
 
-* versio 1.2 - 30.03.2016 - Tarhytti - testiaskeleet-kappale muutettu taulukkomuotoon & esimerkkejä lisätty
-* versio 1.1 - 22.03.2016 - Tarhytti - pohjaan tehty kosmeettisia muutoksia
-* versio 1.0 - 24.12.2015 - Tarhytti - testitapaus hyväksytty
-* versio 0.1 - 26.06.2015 - Narsuman - testitapaus luotu
+* versio 0.1 - 20.03.2017 - Mika - testitapaus luotu
 
 ### Testin kuvaus
 
-esim 1: Tarkista että kirjautumiseen kuluva aika ei ylitä 3 sekunnin rajaa alle palvelun ollessa kuormitettu alle 80 % 
-
-esim 2: Testataan kosteushälytyksen toiminta
+* Tarkastetaan, että ilmoitukset lähetetään alle 2min ajassa kaikille osapuolille.
 
 ### Testin tavoite
 
-esim 1: Tarkistetaan, että palvelun kuormitusaste ei vaikuta liiaksi kirjautumiseen käytettävään aikaan. Kirjatuminen testataan palvelun ollessa eri kuormitusasteilla. Mittaus tehdään käyttäjärajapinnasta.
-
-esim2: Tarkistetaan, että järjestelmään voidaa asettaa hälytysraja kosteudelle ja että ko hälytysrajan ylittyessä hälytys lähetetään ennalta määriteltyyn numeroon.
+* Testin tavoitteena on varmistaa, että ilmoitukset toimivat kuten niiden pitää.
 
 ### Linkit
 
-  * Vaatimus: [REQID10202]() Asiakkaan kirjautumispyyntö palveluun saa kestää normaalisti korkeintaan (3) sekuntia   
+  * Vaatimus: [TVX004](https://github.com/Nakuz0r/TTOS0100/wiki/Vaatimusmaarittely#palveluun-liittyv%C3%A4t-toiminnalliset-vaatimukset) Kaikki osapuolet saavat ilmoituksen, kun niille on tarvetta.   
   * Käyttötapaus: [UC12345]()
-  * Ominaisuus: [XXXXX]()
+  * Ominaisuus: [XXXXX](https://github.com/Nakuz0r/TTOS0100/wiki/Ominaisuus-3:-Ilmoitusten-l%C3%A4hett%C3%A4minen)
 
 ### Alkutilanne (Pre-state): 
 
