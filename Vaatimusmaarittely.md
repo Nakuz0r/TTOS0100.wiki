@@ -68,7 +68,7 @@ Opiskelija valmistelee työnsä, ja lisää sen Opparin Arviointityökaluun tila
 | TVX001 | Mahdollisuus vaihtaa kieltä, suomi ruotsi tai englanti. | Käytettävyys
 | TVX002 | Mahdollista kirjautua sisään ja ulos | Tunnistautuminen
 | TVX003 | Mahdollisuus lukea opinnäytetöitä | Käytettävyys
-| TVX004 | Opiskelija saa ilmoituksen kun hänen opinnäytetyö on arvioitu | Ilmoitukset
+| TVX004 | Kaikki osapuolet saavat ilmoituksen kun heille on lisätty työ arvioitavaksi / työ on arvioitu | Ilmoitukset
 | TVX005 | Koulutusvastaavan täytyy pystyä lukemaan työ, vaikka ei arvioisi tätä | Käytettävyys
 | TVX006 | Arvioijien sekä arvioitavan täytyy pystyä tunnistautumaan | Tunnistautuminen 
 | TVX007 | Arvoijat saavat ilmoituksen, kun heille on lisätty työ jonka he voivat arvioida | Ilmoitukset 
