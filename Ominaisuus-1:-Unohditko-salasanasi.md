@@ -12,7 +12,7 @@ Ominaisuudella pyritään ehkäisemään kadonneita salasanoja ja tunnuksia. Jos
 
 Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä tai pohjana niille.
 
-* [Use Case 1](https://github.com/Nakuz0r/TTOS0100/wiki/Use-Case-2---Opinn%C3%A4ytety%C3%B6n-l%C3%A4hett%C3%A4minen)
+* [Use Case](https://github.com/Nakuz0r/TTOS0100/wiki/Use-Case-2---Opinn%C3%A4ytety%C3%B6n-l%C3%A4hett%C3%A4minen)
 
 ### Ominaisuuteen liittyvät käyttöliittymänäkymät tai mockup
 
