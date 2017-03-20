@@ -110,8 +110,7 @@ Opiskelija valmistelee työnsä, ja lisää sen Opparin Arviointityökaluun tila
 | TTX002 | Tunnistautuminen/kirjautuminen JAMK tunnuksilla | Tietoturva |
 
 ## Palvelu MockUp-prototyyppi
-
-
+* Linkki tulossa :D
 
 ![](https://openclipart.org/image/800px/svg_to_png/236916/1452485143.png&disposition=attachment)
 
