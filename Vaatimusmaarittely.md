@@ -80,7 +80,7 @@ Opiskelija valmistelee työnsä, ja lisää sen Opparin Arviointityökaluun tila
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset
 
 | Id | Vaatimuksen kuvaus | kategoria |
-|:-:|:-:|:-:|:-:|
+|:-:|:-:|:-:|
 | ETX001 | Täytyy toimia kaikilla selaimilla | Ei-toiminnallinen 
 | ETX002 | Täytyy toimia mobiililaitteilla | Ei-toiminnallinen 
 | ETX003 | Tukee montaa eri kieltä (Suomi, Ruotsi, Englanti) | Ei-toiminnallinen 
@@ -91,7 +91,7 @@ Opiskelija valmistelee työnsä, ja lisää sen Opparin Arviointityökaluun tila
 
 
 | Id | Vaatimuksen kuvaus | kategoria |
-|:-:|:-:|:-:|:-:|
+|:-:|:-:|:-:|
 | SKX001 | Sivun täytyy latautua alle 0,5s | Suorituskyky
 | SKX002 | Täytyy kestää minimissään 200 samanaikaisen käyttäjän kuormitus | Suorituskyky
 
@@ -99,13 +99,13 @@ Opiskelija valmistelee työnsä, ja lisää sen Opparin Arviointityökaluun tila
 
 
 | Id | Vaatimuksen kuvaus | kategoria |
-|:-:|:-:|:-:|:-:|
+|:-:|:-:|:-:|
 | LVX001 | Palvelun täytyy tallentaa tiedot virheen sattuessa, jotta kaikki tiedot eivät häviä | Luotettavuus |
 
 ### Tietoturva
 
 | Id | Vaatimuksen kuvaus | kategoria |
-|:-:|:-:|:-:|:-:|
+|:-:|:-:|:-:|
 | TTX001 | Suojattu HTTPS yhteys | Tietoturva |
 | TTX002 | Tunnistautuminen/kirjautuminen JAMK tunnuksilla | Tietoturva |
 
