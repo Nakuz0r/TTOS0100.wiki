@@ -126,13 +126,13 @@ Opiskelija valmistelee työnsä, ja lisää sen Opparin Arviointityökaluun tila
 
 ### Testattavuus
 
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
+| Id | Vaatimuksen kuvaus | kategoria |
+|:-:|:-:|:-:|
+| TES001 | Vaatimus? | Testattavuus |
+| TES002 | Vaatimus? | Testattavuus |
+| TES003 | Vaatimus? | Testattavuus |
+| TES004 | Vaatimus? | Testattavuus |
+| TES005 | Vaatimus? | Testattavuus |
 
 
 
