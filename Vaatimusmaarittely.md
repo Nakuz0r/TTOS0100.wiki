@@ -64,7 +64,7 @@ Opiskelija valmistelee työnsä, ja lisää sen Opparin Arviointityökaluun tila
 
 
 | Id | Vaatimuksen kuvaus | kategoria |
-|:-:|:-:|:-:|:-:|
+|:-:|:-:|:-:|
 | TVX001 | Mahdollisuus vaihtaa kieltä, suomi ruotsi tai englanti. | Käytettävyys
 | TVX002 | Mahdollista kirjautua sisään ja ulos | Tunnistautuminen
 | TVX003 | Mahdollisuus lukea opinnäytetöitä | Käytettävyys
