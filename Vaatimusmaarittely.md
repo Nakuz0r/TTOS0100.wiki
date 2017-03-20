@@ -110,7 +110,7 @@ Opiskelija valmistelee työnsä, ja lisää sen Opparin Arviointityökaluun tila
 | TTX002 | Tunnistautuminen/kirjautuminen JAMK tunnuksilla | Tietoturva |
 
 ## Palvelu MockUp-prototyyppi
-* Linkki tulossa :D
+* ![Linkki rototyyppiin](https://www.fluidui.com/editor/live/livePreview/cF9iWHdLN20weUdyTkhRMDhOa2ZQS1RFeEl2dlFKV0pIRQ==)
 
 ## Tärkeimmät tunnistetut ominaisuudet (Features)
 
