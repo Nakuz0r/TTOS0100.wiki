@@ -52,6 +52,9 @@ Opiskelija valmistelee työnsä, ja lisää sen Opparin Arviointityökaluun tila
 ![](https://i.imgur.com/0mbQGCt.png&disposition=attachment)
 ![](https://i.imgur.com/lww7qfR.png&disposition=attachment)
 
+## Tarttumapinta kuvaus (Touchpoint diagram)
+
+![](https://github.com/Nakuz0r/TTOS0100/blob/master/Untitled%20Diagram3214.png)
 
 ## Yleiset käyttötapaukset (General Use Cases)
 
