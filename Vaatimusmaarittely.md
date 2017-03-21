@@ -112,7 +112,7 @@ Opiskelija valmistelee työnsä, ja lisää sen Opparin Arviointityökaluun tila
 
 ## Palvelu MockUp-prototyyppi
 * [Linkki rototyyppiin](https://www.fluidui.com/editor/live/livePreview/cF9iWHdLN20weUdyTkhRMDhOa2ZQS1RFeEl2dlFKV0pIRQ==)
-
+![](http://i.imgur.com/UeWpgTL.png)
 ## Tärkeimmät tunnistetut ominaisuudet (Features)
 
 
