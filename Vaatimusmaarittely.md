@@ -120,24 +120,3 @@ Opiskelija valmistelee työnsä, ja lisää sen Opparin Arviointityökaluun tila
 | [Unohditko Salasanasi](https://github.com/Nakuz0r/TTOS0100/wiki/Ominaisuus-1:-Unohditko-salasanasi) | Korkea | 
 | [Ketkä Näkevät](https://github.com/Nakuz0r/TTOS0100/wiki/Ominaisuus-2:-Ketk%C3%A4-n%C3%A4kev%C3%A4t-valintaikkuna) | Matala | 
 | [Ilmoitusten lähettäminen](https://github.com/Nakuz0r/TTOS0100/wiki/Ominaisuus-3:-Ilmoitusten-l%C3%A4hett%C3%A4minen) | Korkea | 
-
-
-# Testauksen vaatimukset (Testing requirements)
-
-### Testattavuus
-
-| Id | Vaatimuksen kuvaus | Kategoria |
-|:-:|:-:|:-:|
-| TES001 | Vaatimus? | Testattavuus |
-| TES002 | Vaatimus? | Testattavuus |
-| TES003 | Vaatimus? | Testattavuus |
-| TES004 | Vaatimus? | Testattavuus |
-| TES005 | Vaatimus? | Testattavuus |
-
-
-
-# Tunnistetut riskit ja testikohteet
-
-  * Riski -> Testaustarve
-  * Vaatimus -> Testaustarve
-
