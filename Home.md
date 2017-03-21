@@ -8,7 +8,7 @@ Tämä on harjoitustyön etusivu
 
 # Opinnäytetyön arviointi järjestelmä
 
-<img src="https://cdn.pixabay.com/photo/2012/04/18/00/46/figure-36326_960_720.png" width="40" height="400">
+<img src="https://cdn.pixabay.com/photo/2012/04/18/00/46/figure-36326_960_720.png" width="400" height="400">
 
 
 ### Tiedot
