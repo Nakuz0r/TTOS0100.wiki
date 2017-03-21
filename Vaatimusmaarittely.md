@@ -119,4 +119,13 @@ Opiskelija valmistelee työnsä, ja lisää sen Opparin Arviointityökaluun tila
 | :-: | :-: |
 | [Unohditko Salasanasi](https://github.com/Nakuz0r/TTOS0100/wiki/Ominaisuus-1:-Unohditko-salasanasi) | Korkea | 
 | [Ketkä Näkevät](https://github.com/Nakuz0r/TTOS0100/wiki/Ominaisuus-2:-Ketk%C3%A4-n%C3%A4kev%C3%A4t-valintaikkuna) | Matala | 
-| [Ilmoitusten lähettäminen](https://github.com/Nakuz0r/TTOS0100/wiki/Ominaisuus-3:-Ilmoitusten-l%C3%A4hett%C3%A4minen) | Korkea | 
+| [Ilmoitusten lähettäminen](https://github.com/Nakuz0r/TTOS0100/wiki/Ominaisuus-3:-Ilmoitusten-l%C3%A4hett%C3%A4minen) | Korkea |
+
+
+## Julkaisun suunnitelma
+
+| Aika + Ominaisuuus | Kuvaus | Vastuu | Prioriteetti |
+|:-:|:-:|:-:|:-:|
+| 1.4.2017 [Ominaisuus 1](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
+| 10.4.2017 [Ominaisuus 2](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
+| 30.4.2017 [Ominaisuus 3](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
