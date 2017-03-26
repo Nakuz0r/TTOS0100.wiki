@@ -5,6 +5,11 @@ TTOS0100-Kurssin asiakasprofiilit.
 ## Sisällysluettelo
 
 * [Asiakasprofiili 1](#asiakasprofiili-1)
+* [Asiakasprofiili 2](#asiakasprofiili-2)
+* [Asiakasprofiili 3](#asiakasprofiili-3)
+* [Asiakasprofiili 4](#asiakasprofiili-4)
+* [Asiakasprofiili 5](#asiakasprofiili-5)
+* [Asiakasprofiili 6](#asiakasprofiili-6)
 
 # Asiakasprofiili 1
 
