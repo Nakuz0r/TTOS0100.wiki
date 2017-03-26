@@ -36,31 +36,10 @@ Toista seuraavat testiaskeleet.
 | 2. Mittaa aika, kuinka kauan siinä kestää. | |
 | 3. Arvioi työ | Ilmoitukset lähetetään kun työ on arvioitu |
 
-
-### Huomioitava testin aikana
-
-esim
- * *Huomioi:* esim. Kirjautumisen aikana näyttö ei välky
- * *Huomioi:* esim. Tervetuloviesti ilmestyy välittömästi (alle 1s)
-
 ### Testin lopputilanne (End-State)
 
-esim 1:
- - Jokainen kirjaantuminen onnistui
-
-esim 2:
- - Järjestelmässä ei ole päällä kosteushälytystä
+ - Kaikille lähetettiin tarvittavat ilmoitukset
 
 ### Testin "tuomio"/tulos (Pass/Fail Criteria):
 
-esim 1:
-
-PASS Kirjaantumiseen kului aikaa =< 3 sekuntia
-
-FAIL Kirjaantumiseen kului aikaa  > 3 sekuntia
-
-esim 2:
-
-PASS: hälytysrajan pystyi asettamaan ja hälytys lähetettiin määriteltyyn numeroon rajan ylittyessä
-
-FAIL: hälytystä ei lähetetty
+PASS, Ilmoitukset lähetettiin oikein.
