@@ -1,4 +1,4 @@
-### Testitapaus ID  : TCID1234
+### Testitapaus ID  : 001
 
   * Testitapauksen suunnittelija: Mika
   * Testitapauksen hyväksyjä: Mika
