@@ -125,9 +125,13 @@ Opiskelija valmistelee työnsä, ja lisää sen Opparin Arviointityökaluun tila
 
 ## Testitapaukset
 [Testitapaus 1](https://github.com/Nakuz0r/TTOS0100/wiki/Testitapaus-1:-Ilmoitukset)
+
 [Testitapaus 2](https://github.com/Nakuz0r/TTOS0100/wiki/Testitapaus-2:-Kielen-valitseminen)
+
 [Testitapaus 3](https://github.com/Nakuz0r/TTOS0100/wiki/Testitapaus-3:-Salasanan-palautus)
+
 [Testitapaus 4](https://github.com/Nakuz0r/TTOS0100/wiki/Testitapaus-4:-Arvioinnin-jatkaminen-my%C3%B6hemmin)
+
 [Testitapaus 5](https://github.com/Nakuz0r/TTOS0100/wiki/Testitapaus-5:-Opparin-l%C3%A4hett%C3%A4minen-palveluun)
 
 ## Julkaisun suunnitelma
