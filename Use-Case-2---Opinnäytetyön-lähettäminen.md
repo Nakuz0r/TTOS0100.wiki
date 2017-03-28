@@ -1,4 +1,4 @@
-![](https://github.com/Nakuz0r/TTOS0100/blob/master/Untitled%20Diagram2.png)
+![](https://github.com/Nakuz0r/TTOS0100/blob/master/UCD2.png)
 
 ## Use Case 2, Opinnäytetyön lähettäminen.
 Opinnäytetyö olisi valmis arviointia vaille, opiskelijan täytyy vain lähettää työnsä ohjelmaan muiden arvioitavaksi ja luettavaksi.
